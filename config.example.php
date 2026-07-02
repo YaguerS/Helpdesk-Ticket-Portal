@@ -1,0 +1,2 @@
+<?php
+define('DISCORD_WEBHOOK_URL', 'PUT_YOUR_WEBHOOK_HERE');
